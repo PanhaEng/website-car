@@ -1,0 +1,6 @@
+{
+  "name": "Unique Plus — Luxury & Exotic Car Rental",
+  "description": "Curated luxury, supercar, and executive vehicle rentals with 24/7 private concierge and doorstep delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
